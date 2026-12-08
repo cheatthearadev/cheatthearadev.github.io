@@ -6,21 +6,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Cheat Theara | Full-Stack Developer</title>
   <meta name="description"
-    content="Cheat Theara is a Full-Stack Developer student in Phnom Penh, Cambodia, building fast, accessible websites and web apps from the screen to the database." />
+    content="Cheat Theara is a Full-Stack Developer student at Build Bright University in Phnom Penh, Cambodia, building fast, accessible websites and web apps from the screen to the database." />
   <meta name="author" content="Cheat Theara" />
   <meta name="theme-color" content="#0a0c14" />
   <link rel="canonical" href="https://cheatthearadev.github.io/" />
 
-  <!-- Open Graph / Twitter: replace the image with a 1200x630 preview of your site -->
+  <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Cheat Theara" />
   <meta property="og:title" content="Cheat Theara | Full-Stack Developer" />
-  <meta property="og:description" content="Full-stack developer building products end to end." />
+  <meta property="og:description" content="Full-Stack Developer student at Build Bright University, Phnom Penh, Cambodia." />
   <meta property="og:url" content="https://cheatthearadev.github.io/" />
   <meta property="og:image" content="https://cheatthearadev.github.io/image/image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Cheat Theara | Full-Stack Developer" />
   <meta name="twitter:description"
-    content="Full-stack developer building accessible web experiences in Phnom Penh, Cambodia." />
+    content="Full-Stack Developer student building accessible web experiences in Phnom Penh, Cambodia." />
   <meta name="twitter:image" content="https://cheatthearadev.github.io/image/image.png" />
 
   <link rel="icon"
@@ -32,16 +33,30 @@
     rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 
+  <!-- Structured data: tells Google who this page is about -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Cheat Theara",
+    "alternateName": "cheatthearadev",
     "jobTitle": "Full-Stack Developer",
+    "description": "Full-Stack Developer student at Build Bright University in Phnom Penh, Cambodia.",
     "url": "https://cheatthearadev.github.io/",
-    "sameAs": ["https://github.com/cheatthearadev"],
-    "alumniOf": "Build Bright University",
-    "address": { "@type": "PostalAddress", "addressLocality": "Phnom Penh", "addressCountry": "KH" }
+    "image": "https://cheatthearadev.github.io/image/image.png",
+    "sameAs": [
+      "https://github.com/cheatthearadev",
+      "https://www.linkedin.com/in/cheatthearadev"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Build Bright University"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Phnom Penh",
+      "addressCountry": "KH"
+    }
   }
   </script>
 
@@ -123,14 +138,13 @@
               </svg>
               GitHub
             </a>
-            <!-- Put your CV at assets/Cheat-Theara-CV.pdf -->
+            <!-- Put your CV at assets/Cheat-Theara-CV.pdf (remove this button if you have no CV yet) -->
             <a href="assets/Cheat-Theara-CV.pdf" class="btn btn--ghost" download>Download CV ↓</a>
           </div>
         </div>
 
         <div class="hero__photo reveal">
           <div class="photo-ring">
-            <!-- REPLACE: use a photo with plain/transparent background, square, around 800x800, saved as WebP -->
             <img src="./image/image.png" alt="Portrait of Cheat Theara" width="400" height="400" fetchpriority="high"
               decoding="async" />
           </div>
@@ -146,7 +160,6 @@
         <!-- EDIT the numbers in data-count to match reality -->
         <div class="stat"><strong><span data-count="2">2</span>+</strong><span>Projects built</span></div>
         <div class="stat"><strong><span data-count="8">8</span>+</strong><span>Technologies explored</span></div>
-        <!-- Update these values to match your actual learning duration and repository count. -->
         <div class="stat"><strong><span data-count="1">1</span>+</strong><span>Years learning</span></div>
         <div class="stat"><strong><span data-count="1">1</span>+</strong><span>GitHub repositories</span></div>
       </div>
@@ -160,8 +173,8 @@
           <h2>Passionate about code, <em>focused on craft.</em></h2>
         </div>
         <div class="about__body reveal">
-          <p class="about__lead">I'm a Full-Stack Developer student at Build Bright University in Cambodia, driven by a
-            genuine passion for programming and web development.</p>
+          <p class="about__lead">I'm Cheat Theara, a Full-Stack Developer student at Build Bright University in
+            Cambodia, driven by a genuine passion for programming and web development.</p>
           <p>I enjoy learning new technologies, building websites, working with databases, and sharpening my skills
             across frontend and backend development. My goal is to grow into a professional Full-Stack Developer who
             ships reliable, well-crafted products.</p>
@@ -264,7 +277,7 @@
         </div>
 
         <div class="projects">
-          <!-- Replace the CSS preview, project links, and stack badges with verified project details. -->
+          <!-- PROJECT 1 -->
           <article class="project reveal" data-cat="webapp frontend">
             <div class="project__media project__media--pos">
               <div class="preview-pos" role="img"
@@ -295,6 +308,7 @@
               <div class="project__links">
                 <a class="btn btn--small btn--primary" href="https://minimart-project-seven.vercel.app" target="_blank"
                   rel="noopener">Live demo ↗</a>
+                <!-- Remove this Code button if the MINIMART_POS repository is private or does not exist. -->
                 <a class="btn btn--small btn--ghost" href="https://github.com/cheatthearadev/MINIMART_POS"
                   target="_blank" rel="noopener">Code</a>
               </div>
@@ -324,14 +338,13 @@
               </ul>
               <div class="project__links">
                 <span class="btn btn--small btn--ghost is-disabled">Coming soon</span>
-                <!-- Replace with this project's exact repository URL when it is public. -->
                 <a class="btn btn--small btn--ghost" href="https://github.com/cheatthearadev" target="_blank"
                   rel="noopener">GitHub profile ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- PROJECT 3 (optional): copy this block for your Telegram bot and set data-cat="backend" -->
+          <!-- PROJECT 3 -->
           <article class="project reveal" data-cat="backend">
             <div class="project__media project__media--terminal">
               <div class="preview-terminal" role="img"
@@ -368,7 +381,6 @@
           <h2>Education &amp; <em>growth.</em></h2>
         </div>
         <ol class="timeline">
-          <!-- EDIT the dates and items -->
           <li class="reveal">
             <span class="timeline__date">Present</span>
             <h3>Full-Stack Developer Student</h3>
@@ -428,15 +440,16 @@
           <h2>Let's build something <em>together.</em></h2>
           <p class="muted">Have a project, an internship or just want to say hi? Send a message and I'll reply soon.</p>
           <ul class="contact__list">
-            <!-- REPLACE with your real email and links -->
-            <li><a href="mailto:you@example.com"></a></li>
+            <li><a href="mailto:cheatthearadev@gmail.com">cheatthearadev@gmail.com</a></li>
             <li><a href="https://github.com/cheatthearadev" target="_blank" rel="noopener">github.com/cheatthearadev</a>
             </li>
+            <li><a href="https://www.linkedin.com/in/cheatthearadev" target="_blank"
+                rel="noopener">linkedin.com/in/cheatthearadev</a></li>
             <li>Phnom Penh, Cambodia</li>
           </ul>
         </div>
 
-        <!-- REPLACE YOUR_FORM_ID with your Formspree form ID (formspree.io, free) -->
+        <!-- REPLACE YOUR_FORM_ID with your Formspree form ID (formspree.io, free), or delete this whole form -->
         <form class="form reveal" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"
           novalidate>
           <label>Name
@@ -457,9 +470,11 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <p>© <span id="year"></span> Cheat Theara.</p>
+      <p>© <span id="year"></span> Cheat Theara. Phnom Penh, Cambodia.</p>
       <div class="footer__links">
         <a href="https://github.com/cheatthearadev" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/cheatthearadev" target="_blank" rel="noopener"
+          aria-label="LinkedIn">LinkedIn</a>
         <a href="#home">Back to top ↑</a>
       </div>
     </div>
