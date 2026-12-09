@@ -24,9 +24,11 @@
     content="Full-Stack Developer student building accessible web experiences in Phnom Penh, Cambodia." />
   <meta name="twitter:image" content="https://cheatthearadev.github.io/image/image.png" />
 
+  <!-- Favicon: real files in the site root so Google can find them -->
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
-<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -47,7 +49,7 @@
     "image": "https://cheatthearadev.github.io/image/image.png",
     "sameAs": [
       "https://github.com/cheatthearadev",
-      "https://www.linkedin.com/in/cheatthearadev"
+      "https://www.linkedin.com/in/cheatthearadev/"
     ],
     "alumniOf": {
       "@type": "CollegeOrUniversity",
@@ -58,6 +60,16 @@
       "addressLocality": "Phnom Penh",
       "addressCountry": "KH"
     }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Cheat Theara",
+    "alternateName": "cheatthearadev",
+    "url": "https://cheatthearadev.github.io/"
   }
   </script>
 
@@ -179,6 +191,10 @@
           <p>I enjoy learning new technologies, building websites, working with databases, and sharpening my skills
             across frontend and backend development. My goal is to grow into a professional Full-Stack Developer who
             ships reliable, well-crafted products.</p>
+          <p>Beyond the web, I'm studying Java and JDBC to build database-driven applications, building a Python
+            Telegram bot backed by MySQL, and learning computer networking with Cisco Packet Tracer. I learn best by
+            building real projects, from a mini-mart point-of-sale app to a computer shop website, and sharing them
+            on GitHub as <strong>cheatthearadev</strong>.</p>
           <a href="#contact" class="link">Let's work together →</a>
 
           <dl class="facts">
@@ -435,35 +451,33 @@
 
     <!-- ============ CONTACT ============ -->
     <section class="section" id="contact">
-      <div class="container contact">
+      <div class="container contact" style="grid-template-columns: 1fr;">
         <div class="section__head reveal">
           <p class="eyebrow">06 — Contact</p>
           <h2>Let's build something <em>together.</em></h2>
-          <p class="muted">Have a project, an internship or just want to say hi? Send a message and I'll reply soon.</p>
+          <p class="muted">Have a project, an internship or just want to say hi? Email me and I'll reply soon.</p>
+          <p class="hero__cta" style="margin: 1.5rem 0;">
+            <a class="btn btn--primary"
+              href="mailto:cheatthearadev@gmail.com?subject=Hello%20Cheat%20Theara">Email me ✉</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/cheatthearadev/" target="_blank"
+              rel="noopener">LinkedIn ↗</a>
+            <a class="btn btn--ghost" href="https://github.com/cheatthearadev" target="_blank"
+              rel="noopener">GitHub ↗</a>
+          </p>
           <ul class="contact__list">
             <li><a href="mailto:cheatthearadev@gmail.com">cheatthearadev@gmail.com</a></li>
             <li><a href="https://github.com/cheatthearadev" target="_blank" rel="noopener">github.com/cheatthearadev</a>
             </li>
-            <li><a href="https://www.linkedin.com/in/cheatthearadev" target="_blank"
+            <li><a href="https://www.linkedin.com/in/cheatthearadev/" target="_blank"
                 rel="noopener">linkedin.com/in/cheatthearadev</a></li>
             <li>Phnom Penh, Cambodia</li>
           </ul>
         </div>
 
-        <!-- REPLACE YOUR_FORM_ID with your Formspree form ID (formspree.io, free), or delete this whole form -->
-        <form class="form reveal" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"
-          novalidate>
-          <label>Name
-            <input type="text" name="name" required autocomplete="name" />
-          </label>
-          <label>Email
-            <input type="email" name="email" required autocomplete="email" />
-          </label>
-          <label>Message
-            <textarea name="message" rows="5" required></textarea>
-          </label>
-          <button class="btn btn--primary" type="submit">Send message</button>
-          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        <!-- Hidden stub so script.js does not error now that the contact form is gone.
+             Delete it after removing the contactForm code from script.js. -->
+        <form id="contactForm" hidden>
+          <p id="formStatus"></p>
         </form>
       </div>
     </section>

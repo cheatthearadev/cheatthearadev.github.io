@@ -134,47 +134,5 @@ chips.forEach((chip) => {
   });
 });
 
-/* ---------- Contact form (Formspree) ---------- */
-const form = document.getElementById("contactForm");
-const statusEl = document.getElementById("formStatus");
-const submitButton = form.querySelector('button[type="submit"]');
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  statusEl.className = "form__status";
-  let valid = true;
-  form.querySelectorAll("input, textarea").forEach((f) => {
-    const bad = !f.value.trim() || (f.type === "email" && !/^\S+@\S+\.\S+$/.test(f.value));
-    f.classList.toggle("is-invalid", bad);
-    f.setAttribute("aria-invalid", String(bad));
-    if (bad) valid = false;
-  });
-  if (!valid) {
-    statusEl.textContent = "Please fill in all fields with a valid email.";
-    statusEl.classList.add("err");
-    form.querySelector(".is-invalid").focus();
-    return;
-  }
-  statusEl.textContent = "Sending…";
-  submitButton.disabled = true;
-  form.setAttribute("aria-busy", "true");
-  try {
-    const res = await fetch(form.action, {
-      method: "POST",
-      body: new FormData(form),
-      headers: { Accept: "application/json" },
-    });
-    if (!res.ok) throw new Error("Request failed");
-    form.reset();
-    statusEl.textContent = "Thanks! Your message was sent.";
-    statusEl.classList.add("ok");
-  } catch (err) {
-    statusEl.textContent = "Something went wrong. Please try again or contact me through GitHub.";
-    statusEl.classList.add("err");
-  } finally {
-    submitButton.disabled = false;
-    form.removeAttribute("aria-busy");
-  }
-});
-
 /* ---------- Footer year ---------- */
 document.getElementById("year").textContent = new Date().getFullYear();
